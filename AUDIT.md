@@ -1,21 +1,19 @@
 # UX & Technical Audit
 
 ## UX Observations
-The scan flow is straightforward and easy to follow, with a clear step-by-step progression. The completion state provides good feedback to the user, and the messaging feature adds a useful communication channel between patients and the clinic.
+The scan flow is simple and easy to follow, with a clear step-by-step structure. Users can understand what to do at each stage without confusion. The completion screen gives clear feedback that the scan is done. The messaging feature is useful because it allows patients to communicate directly with the clinic.
 
 ## Challenges
-One key challenge is camera positioning. Without guidance, users may struggle to properly align their face, which can impact scan quality. There is also no validation to ensure the captured images are clear or usable. Additionally, the messaging system does not support real-time updates.
+One of the main challenges is camera positioning. Without guidance, users may find it difficult to align their face correctly, which can affect scan quality. There is also no real-time feedback to tell users if their images are good enough. The messaging system works, but it does not update in real time.
 
-## Improvements
-To improve usability, I introduced a visual guidance overlay and basic positioning feedback during the scan process. These changes help users align themselves more accurately. 
-
-For future improvements:
-- Add real-time messaging (e.g., WebSockets)
-- Implement scan quality validation
-- Improve empty states and feedback messages
+## Improvements Implemented
+To improve the experience, I added a visual guide overlay to help users position their face during the scan. This makes the process more intuitive and reduces user error. I also implemented a notification system that records when a scan is completed. In addition, I built a messaging system that allows communication between patients and the clinic using threads stored in the database.
 
 ## Technical Notes
-The application uses Next.js API routes for backend functionality and Prisma ORM for database interactions. PostgreSQL is used as the database for better scalability and reliability. The notification system is implemented as a stub to simulate integration with external services such as Twilio.
+The application is built using Next.js with API routes for backend logic. Prisma ORM is used to manage database operations, and PostgreSQL is used as the database for better scalability. The notification system is designed in a way that can be extended to external services like SMS providers if needed.
+
+## Future Improvements
+In the future, the system can be improved by adding real-time messaging, better validation during the scan process, and a separate dashboard for clinicians to manage patient interactions.
 
 ## Summary
-The system is functionally complete and follows a clean, scalable architecture. The current implementation focuses on core functionality, with clear opportunities for enhancing user experience and real-time capabilities in future iterations.
+The application is functional and covers the main requirements. It provides a solid base that can be expanded with additional features in the future.
